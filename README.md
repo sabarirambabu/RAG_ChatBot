@@ -1,101 +1,127 @@
-💬 Customer Support RAG Chatbot
-A lightweight Retrieval-Augmented Generation (RAG) chatbot built using Streamlit Streamlit, Google Gemini API, and FAISS Vector Database.
-This chatbot answers customer support queries using a custom Knowledge Base by retrieving relevant information and generating accurate responses.
+# 💬 Customer Support RAG Chatbot
 
-🚀 Features
-	•	🔍 Semantic Search using Vector Database
-	•	🤖 AI Responses using Google Gemini
-	•	⚡ Fast and Lightweight UI
-	•	⏱ Response Time Display
-	•	🔴 Highlights High Priority Issues
-	•	📚 Uses Custom Customer Support KB
-	•	🧠 RAG Architecture
-	•	💻 Easy to Run Locally
+A lightweight AI chatbot that answers customer support queries using a custom knowledge base.
+Built with Retrieval-Augmented Generation (RAG), vector search, and Gemini API.
 
-🛠️ Tech Stack
-Technology
-Purpose
-Python
-Backend
-Streamlit Streamlit
-Web Interface
-Google Gemini API
-Response Generation
-FAISS
-Vector Database
-Sentence Transformers
-Embeddings
-LangChain
-Chunking & Retrieval
+---
 
-📂 Project Structure
+## 🚀 Features
+
+* AI-powered customer support chatbot
+* Retrieves answers from custom knowledge base
+* Fast semantic search with FAISS
+* Clean and responsive Streamlit UI
+* Response time tracking
+* High-priority issues highlighted
+* Lightweight and easy to run locally
+
+---
+
+## 🛠️ Tech Stack
+
+* Python
+* Streamlit
+* Gemini API
+* FAISS Vector Database
+* Sentence Transformers
+* LangChain
+
+---
+
+## 📂 Project Structure
+
+```text id="e0bl5s"
 RAG-chatbot/
 │── app.py
 │── setup.py
 │── utils.py
-│── data/customer_support_kb.txt
+│── customer_support_kb.txt
 │── vectorstore/
-│── .env
+│── requirements.txt
+│── .gitignore
 │── README.md
+│── .env
+```
 
-⚙️ Installation
-1️⃣ Clone Repository
-git clone <your-repo-link>
+---
+
+## ⚙️ Installation
+
+```bash id="5afwt8"
+git clone <repository-url>
 cd RAG-chatbot
-2️⃣ Create Virtual Environment
+
 python -m venv venv
 source venv/bin/activate
-3️⃣ Install Dependencies
+
 pip install -r requirements.txt
+```
 
-🔑 Environment Setup
-Create .env file:
+---
+
+## 🔑 Environment Setup
+
+Create a `.env` file:
+
+```env id="rxkxyc"
 GOOGLE_API_KEY=your_api_key_here
-Get API key from Google Google AI Studio.
+```
 
-🧠 Build Vector Database
-Run:
+---
+
+## 🧠 Create Vector Database
+
+```bash id="0cboq9"
 python setup.py
-This will:
-	•	Load knowledge base
-	•	Chunk text
-	•	Generate embeddings
-	•	Store vectors in FAISS
+```
 
-▶️ Run Application
+---
+
+## ▶️ Run Application
+
+```bash id="7k7r9p"
 streamlit run app.py
+```
 
-💬 Example Queries
-	•	I was charged twice
-	•	Refund not received
-	•	Login failed
-	•	Fraud transaction happened
-	•	My order is delayed
-	•	Damaged product received
+---
 
-🔴 Priority Logic
-If the retrieved issue has High Priority, chatbot response is highlighted in red.
-Examples:
-	•	Fraud / Unauthorized Transaction
-	•	Double Charge / Multiple Payments
+## 💬 Example Queries
 
-🧩 How It Works
-	1	User enters question
-	2	Query converted into embeddings
-	3	Similar chunks retrieved from FAISS
-	4	Relevant context sent to Google Gemini
-	5	Final response shown in UI
+* I was charged twice
+* Refund not received
+* Fraud transaction happened
+* Login issue
+* Delivery delayed
+* Damaged product received
 
-📈 Future Enhancements
-	•	🎤 Voice Input / Output
-	•	🌐 Multi-language Support
-	•	📊 Admin Dashboard
-	•	📝 Chat History
-	•	☁️ Cloud Deployment
-	•	📱 Mobile Responsive UI
+---
 
-👨‍💻 Author
+## ⚙️ How It Works
+
+1. User enters a query
+2. Relevant data is retrieved from FAISS
+3. Context is sent to Gemini API
+4. AI generates final response
+5. Result displayed in Streamlit
+
+---
+
+## 📈 Future Improvements
+
+* Voice chatbot
+* Chat history
+* Multi-language support
+* Cloud deployment
+* Admin dashboard
+
+---
+
+## 👨‍💻 Author
+
 SabariRam D
 
-📄 License
-This project is for educational and portfolio purposes.
+---
+
+## 📄 License
+
+For educational and portfolio purposes only.
